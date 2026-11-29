@@ -1,6 +1,6 @@
 {
- "stand": "2026-11-28T10:59:38+00:00",
- "karten_gesamt": 8682,
+ "stand": "2026-11-29T10:57:34+00:00",
+ "karten_gesamt": 8481,
  "sets": 54,
  "min_preis_listen": 5.0,
  "begehrt": [
@@ -329,19 +329,6 @@
      "quelle": "Verlauf"
     },
     {
-     "id": "swsh3-66",
-     "name": "Lecryodon",
-     "set": "Flammende Finsternis",
-     "nummer": "66",
-     "bild": "https://assets.tcgdex.net/de/swsh/swsh3/66",
-     "trend": 5.46,
-     "avg1": 6.5,
-     "avg7": 7.18,
-     "avg30": 8.52,
-     "aenderung": -29.9,
-     "quelle": "Verlauf"
-    },
-    {
      "id": "swsh7-172",
      "name": "Aquana V",
      "set": "Drachenwandel",
@@ -378,6 +365,19 @@
      "avg7": 57.54,
      "avg30": 76.3,
      "aenderung": -29.2,
+     "quelle": "Verlauf"
+    },
+    {
+     "id": "sv08.5-152",
+     "name": "Brunnenmaske-Ogerpon-ex",
+     "set": "Prismatische Entwicklungen",
+     "nummer": "152",
+     "bild": "https://assets.tcgdex.net/de/sv/sv08.5/152",
+     "trend": 11.14,
+     "avg1": 9.99,
+     "avg7": 12.28,
+     "avg30": 16.49,
+     "aenderung": -28.7,
      "quelle": "Verlauf"
     }
    ]
@@ -489,29 +489,29 @@
      "quelle": "Verkaufsschnitt"
     },
     {
-     "id": "swsh3-178",
-     "name": "Hundemon V",
-     "set": "Flammende Finsternis",
-     "nummer": "178",
-     "bild": "https://assets.tcgdex.net/de/swsh/swsh3/178",
-     "trend": 14.19,
-     "avg1": 5.06,
-     "avg7": 11.78,
-     "avg30": 8.28,
-     "aenderung": 56.1,
+     "id": "sv06.5-073",
+     "name": "Beatori",
+     "set": "Nebel der Sagen",
+     "nummer": "073",
+     "bild": "https://assets.tcgdex.net/de/sv/sv06.5/073",
+     "trend": 13.88,
+     "avg1": 10.13,
+     "avg7": 14.37,
+     "avg30": 9.39,
+     "aenderung": 50.4,
      "quelle": "Verkaufsschnitt"
     },
     {
-     "id": "swsh3-195",
-     "name": "Fürsorgliche Pokémon-Züchter",
-     "set": "Flammende Finsternis",
-     "nummer": "195",
-     "bild": "https://assets.tcgdex.net/de/swsh/swsh3/195",
-     "trend": 9.3,
-     "avg1": 4.65,
-     "avg7": 9.98,
-     "avg30": 6.29,
-     "aenderung": 53.2,
+     "id": "sv04.5-202",
+     "name": "Relaxo",
+     "set": "Paldeas Schicksale",
+     "nummer": "202",
+     "bild": "https://assets.tcgdex.net/de/sv/sv04.5/202",
+     "trend": 40.78,
+     "avg1": 175.0,
+     "avg7": 44.84,
+     "avg30": 28.8,
+     "aenderung": 48.5,
      "quelle": "Verkaufsschnitt"
     }
    ],
