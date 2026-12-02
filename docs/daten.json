@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-01T10:53:24+00:00",
+ "stand": "2026-12-02T10:48:20+00:00",
  "ebay_aktiv": false,
  "rabatt_prozent": 20.0,
  "karten": [
@@ -14,16 +14,16 @@
    "bild": "https://assets.tcgdex.net/de/sv/sv03.5/199/high.webp",
    "release": "2023-09-22",
    "cardmarket": {
-    "trend": 296.24,
-    "ab": 209.99,
+    "trend": 299.31,
+    "ab": 199.99,
     "durchschnitt": 337.11,
-    "avg1": 241.67,
-    "avg7": 319.87,
-    "avg30": 329.88,
-    "stand": "2026-11-30T16:33:32.043Z",
+    "avg1": 299.5,
+    "avg7": 320.54,
+    "avg30": 318.73,
+    "stand": "2026-12-01T16:33:31.832Z",
     "idProduct": 733794
    },
-   "tcgplayer_usd": 286.23,
+   "tcgplayer_usd": 291.75,
    "wunschpreis": 260,
    "deals": []
   },
@@ -38,16 +38,16 @@
    "bild": "https://assets.tcgdex.net/de/sv/sv08.5/161/high.webp",
    "release": "2025-01-17",
    "cardmarket": {
-    "trend": 1430.0,
-    "ab": 699.0,
+    "trend": 1347.2,
+    "ab": 675.0,
     "durchschnitt": 923.4,
     "avg1": 950.0,
-    "avg7": 1725.54,
-    "avg30": 1166.42,
-    "stand": "2026-11-30T16:33:32.042Z",
+    "avg7": 981.41,
+    "avg30": 1121.12,
+    "stand": "2026-12-01T16:33:32.056Z",
     "idProduct": 805555
    },
-   "tcgplayer_usd": 1105.98,
+   "tcgplayer_usd": 1082.37,
    "wunschpreis": 750,
    "deals": []
   },
@@ -68,10 +68,10 @@
     "avg1": 1575.0,
     "avg7": 1546.66,
     "avg30": 1839.07,
-    "stand": "2026-11-30T16:33:32.042Z",
+    "stand": "2026-12-01T16:33:31.832Z",
     "idProduct": 574273
    },
-   "tcgplayer_usd": 2088.87,
+   "tcgplayer_usd": 2045.92,
    "wunschpreis": 1500,
    "deals": []
   },
@@ -86,16 +86,16 @@
    "bild": "https://assets.tcgdex.net/de/sv/sv03.5/006/high.webp",
    "release": "2023-09-22",
    "cardmarket": {
-    "trend": 7.92,
-    "ab": 3.45,
+    "trend": 7.53,
+    "ab": 3.44,
     "durchschnitt": 8.13,
-    "avg1": 8.03,
-    "avg7": 8.13,
-    "avg30": 8.1,
-    "stand": "2026-11-30T16:33:32.042Z",
+    "avg1": 6.74,
+    "avg7": 7.07,
+    "avg30": 7.94,
+    "stand": "2026-12-01T16:33:31.832Z",
     "idProduct": 733601
    },
-   "tcgplayer_usd": 7.5,
+   "tcgplayer_usd": 8.27,
    "wunschpreis": 5,
    "deals": []
   }
