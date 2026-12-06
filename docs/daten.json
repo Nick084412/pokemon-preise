@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-06T13:26:46+00:00",
+ "stand": "2026-12-06T21:51:26+00:00",
  "ebay_aktiv": false,
  "rabatt_prozent": 20.0,
  "karten": [
@@ -14,16 +14,16 @@
    "bild": "https://assets.tcgdex.net/de/sv/sv03.5/199/high.webp",
    "release": "2023-09-22",
    "cardmarket": {
-    "trend": 282.39,
-    "ab": 199.0,
+    "trend": 309.89,
+    "ab": 150.0,
     "durchschnitt": 337.11,
-    "avg1": 250.0,
-    "avg7": 283.32,
-    "avg30": 306.47,
-    "stand": "2026-12-05T15:42:07.375Z",
+    "avg1": 502.98,
+    "avg7": 321.91,
+    "avg30": 315.39,
+    "stand": "2026-12-06T15:42:06.721Z",
     "idProduct": 733794
    },
-   "tcgplayer_usd": 293.64,
+   "tcgplayer_usd": 296.1,
    "wunschpreis": 260,
    "deals": []
   },
@@ -38,16 +38,16 @@
    "bild": "https://assets.tcgdex.net/de/sv/sv08.5/161/high.webp",
    "release": "2025-01-17",
    "cardmarket": {
-    "trend": 1199.8,
-    "ab": 699.0,
+    "trend": 1144.67,
+    "ab": 675.0,
     "durchschnitt": 1257.06,
-    "avg1": 875.0,
-    "avg7": 834.54,
-    "avg30": 1115.52,
-    "stand": "2026-12-05T15:42:07.356Z",
+    "avg1": 750.0,
+    "avg7": 849.92,
+    "avg30": 1108.86,
+    "stand": "2026-12-06T15:42:06.726Z",
     "idProduct": 805555
    },
-   "tcgplayer_usd": 1058.95,
+   "tcgplayer_usd": 1053.81,
    "wunschpreis": 750,
    "deals": []
   },
@@ -68,7 +68,7 @@
     "avg1": 1850.0,
     "avg7": 1788.69,
     "avg30": 1870.83,
-    "stand": "2026-12-05T15:42:07.375Z",
+    "stand": "2026-12-06T15:42:06.733Z",
     "idProduct": 574273
    },
    "tcgplayer_usd": 2100.43,
@@ -86,16 +86,16 @@
    "bild": "https://assets.tcgdex.net/de/sv/sv03.5/006/high.webp",
    "release": "2023-09-22",
    "cardmarket": {
-    "trend": 7.7,
+    "trend": 7.82,
     "ab": 3.45,
     "durchschnitt": 8.13,
-    "avg1": 8.12,
-    "avg7": 7.39,
-    "avg30": 7.75,
-    "stand": "2026-12-05T15:42:07.356Z",
+    "avg1": 8.94,
+    "avg7": 7.66,
+    "avg30": 7.8,
+    "stand": "2026-12-06T15:42:06.733Z",
     "idProduct": 733601
    },
-   "tcgplayer_usd": 7.79,
+   "tcgplayer_usd": 7.5,
    "wunschpreis": 5,
    "deals": []
   }
