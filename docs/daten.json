@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-08T05:00:06+00:00",
+ "stand": "2026-12-08T18:19:04+00:00",
  "ebay_aktiv": false,
  "rabatt_prozent": 20.0,
  "karten": [
@@ -14,16 +14,16 @@
    "bild": "https://assets.tcgdex.net/de/sv/sv03.5/199/high.webp",
    "release": "2023-09-22",
    "cardmarket": {
-    "trend": 307.96,
+    "trend": 309.18,
     "ab": 150.0,
     "durchschnitt": 337.11,
-    "avg1": 295.0,
-    "avg7": 324.66,
-    "avg30": 315.15,
-    "stand": "2026-12-07T15:42:06.845Z",
+    "avg1": 299.99,
+    "avg7": 324.69,
+    "avg30": 314.53,
+    "stand": "2026-12-08T15:42:06.936Z",
     "idProduct": 733794
    },
-   "tcgplayer_usd": 295.6,
+   "tcgplayer_usd": 298.85,
    "wunschpreis": 260,
    "deals": []
   },
@@ -44,10 +44,10 @@
     "avg1": 750.0,
     "avg7": 849.92,
     "avg30": 1108.86,
-    "stand": "2026-12-07T15:42:06.843Z",
+    "stand": "2026-12-08T15:42:06.936Z",
     "idProduct": 805555
    },
-   "tcgplayer_usd": 1050.65,
+   "tcgplayer_usd": 1041.33,
    "wunschpreis": 750,
    "deals": []
   },
@@ -62,13 +62,13 @@
    "bild": "https://assets.tcgdex.net/de/swsh/swsh7/215/high.webp",
    "release": "2021-08-27",
    "cardmarket": {
-    "trend": 1865.08,
+    "trend": 1986.24,
     "ab": 200.0,
     "durchschnitt": 2118.58,
-    "avg1": 1850.0,
-    "avg7": 1788.69,
-    "avg30": 1870.83,
-    "stand": "2026-12-07T15:42:06.843Z",
+    "avg1": 2775.0,
+    "avg7": 2086.66,
+    "avg30": 1880.84,
+    "stand": "2026-12-08T15:42:06.936Z",
     "idProduct": 574273
    },
    "tcgplayer_usd": 2100.43,
@@ -86,16 +86,16 @@
    "bild": "https://assets.tcgdex.net/de/sv/sv03.5/006/high.webp",
    "release": "2023-09-22",
    "cardmarket": {
-    "trend": 8.1,
+    "trend": 8.07,
     "ab": 3.45,
     "durchschnitt": 8.13,
-    "avg1": 10.6,
-    "avg7": 7.93,
+    "avg1": 7.74,
+    "avg7": 7.96,
     "avg30": 7.88,
-    "stand": "2026-12-07T15:42:07.066Z",
+    "stand": "2026-12-08T15:42:06.936Z",
     "idProduct": 733601
    },
-   "tcgplayer_usd": 7.75,
+   "tcgplayer_usd": 8.18,
    "wunschpreis": 5,
    "deals": []
   }
