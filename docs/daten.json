@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-09T04:45:54+00:00",
+ "stand": "2026-12-09T20:52:44+00:00",
  "ebay_aktiv": false,
  "rabatt_prozent": 20.0,
  "karten": [
@@ -14,16 +14,16 @@
    "bild": "https://assets.tcgdex.net/de/sv/sv03.5/199/high.webp",
    "release": "2023-09-22",
    "cardmarket": {
-    "trend": 309.18,
-    "ab": 150.0,
+    "trend": 308.05,
+    "ab": 198.0,
     "durchschnitt": 337.11,
-    "avg1": 299.99,
-    "avg7": 324.69,
-    "avg30": 314.53,
-    "stand": "2026-12-08T15:42:06.938Z",
+    "avg1": 292.46,
+    "avg7": 322.05,
+    "avg30": 312.67,
+    "stand": "2026-12-09T12:23:33.728Z",
     "idProduct": 733794
    },
-   "tcgplayer_usd": 298.85,
+   "tcgplayer_usd": 299.58,
    "wunschpreis": 260,
    "deals": []
   },
@@ -38,16 +38,16 @@
    "bild": "https://assets.tcgdex.net/de/sv/sv08.5/161/high.webp",
    "release": "2025-01-17",
    "cardmarket": {
-    "trend": 1144.67,
+    "trend": 1117.94,
     "ab": 675.0,
     "durchschnitt": 1257.06,
-    "avg1": 750.0,
-    "avg7": 849.92,
-    "avg30": 1108.86,
-    "stand": "2026-12-08T15:42:06.917Z",
+    "avg1": 900.0,
+    "avg7": 883.25,
+    "avg30": 1097.52,
+    "stand": "2026-12-09T12:23:33.703Z",
     "idProduct": 805555
    },
-   "tcgplayer_usd": 1041.33,
+   "tcgplayer_usd": 1033.0,
    "wunschpreis": 750,
    "deals": []
   },
@@ -62,16 +62,16 @@
    "bild": "https://assets.tcgdex.net/de/swsh/swsh7/215/high.webp",
    "release": "2021-08-27",
    "cardmarket": {
-    "trend": 1986.24,
+    "trend": 2037.14,
     "ab": 200.0,
     "durchschnitt": 2118.58,
-    "avg1": 2775.0,
-    "avg7": 2086.66,
-    "avg30": 1880.84,
-    "stand": "2026-12-08T15:42:06.927Z",
+    "avg1": 2790.0,
+    "avg7": 2308.75,
+    "avg30": 1921.07,
+    "stand": "2026-12-09T12:23:42.411Z",
     "idProduct": 574273
    },
-   "tcgplayer_usd": 2100.43,
+   "tcgplayer_usd": 2120.07,
    "wunschpreis": 1500,
    "deals": []
   },
@@ -86,16 +86,16 @@
    "bild": "https://assets.tcgdex.net/de/sv/sv03.5/006/high.webp",
    "release": "2023-09-22",
    "cardmarket": {
-    "trend": 8.07,
-    "ab": 3.45,
+    "trend": 8.12,
+    "ab": 3.44,
     "durchschnitt": 8.13,
-    "avg1": 7.74,
-    "avg7": 7.96,
-    "avg30": 7.88,
-    "stand": "2026-12-08T15:42:06.927Z",
+    "avg1": 8.82,
+    "avg7": 8.27,
+    "avg30": 7.98,
+    "stand": "2026-12-09T12:23:42.411Z",
     "idProduct": 733601
    },
-   "tcgplayer_usd": 8.18,
+   "tcgplayer_usd": 8.86,
    "wunschpreis": 5,
    "deals": []
   }
