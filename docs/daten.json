@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-13T06:24:40+00:00",
+ "stand": "2026-12-13T23:45:55+00:00",
  "ebay_aktiv": false,
  "rabatt_prozent": 20.0,
  "karten": [
@@ -20,10 +20,10 @@
     "avg1": 293.0,
     "avg7": 337.19,
     "avg30": 308.08,
-    "stand": "2026-12-12T12:23:52.483Z",
+    "stand": "2026-12-13T12:23:52.816Z",
     "idProduct": 733794
    },
-   "tcgplayer_usd": 298.87,
+   "tcgplayer_usd": 298.81,
    "wunschpreis": 260,
    "deals": []
   },
@@ -44,10 +44,10 @@
     "avg1": 950.0,
     "avg7": 922.64,
     "avg30": 1096.41,
-    "stand": "2026-12-12T12:23:52.463Z",
+    "stand": "2026-12-13T12:23:52.829Z",
     "idProduct": 805555
    },
-   "tcgplayer_usd": 1017.85,
+   "tcgplayer_usd": 1015.31,
    "wunschpreis": 750,
    "deals": []
   },
@@ -68,10 +68,10 @@
     "avg1": 1199.99,
     "avg7": 2102.5,
     "avg30": 1942.08,
-    "stand": "2026-12-12T12:23:52.463Z",
+    "stand": "2026-12-13T12:23:52.829Z",
     "idProduct": 574273
    },
-   "tcgplayer_usd": 2097.87,
+   "tcgplayer_usd": 2105.87,
    "wunschpreis": 1500,
    "deals": []
   },
@@ -92,10 +92,10 @@
     "avg1": 10.28,
     "avg7": 8.67,
     "avg30": 8.08,
-    "stand": "2026-12-12T12:23:52.470Z",
+    "stand": "2026-12-13T12:23:52.816Z",
     "idProduct": 733601
    },
-   "tcgplayer_usd": 8.31,
+   "tcgplayer_usd": 8.19,
    "wunschpreis": 5,
    "deals": []
   }
