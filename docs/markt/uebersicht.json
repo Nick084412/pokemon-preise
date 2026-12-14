@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-13T16:40:26+00:00",
+ "stand": "2026-12-14T18:01:24+00:00",
  "karten_gesamt": 8703,
  "sets": 54,
  "min_preis_listen": 5.0,
@@ -128,7 +128,7 @@
      "avg1": 21.5,
      "avg7": 25.91,
      "avg30": 24.89,
-     "aenderung": 3061.7,
+     "aenderung": 127950.0,
      "quelle": "Verlauf"
     },
     {
@@ -141,7 +141,7 @@
      "avg1": 1.55,
      "avg7": 3.29,
      "avg30": 2.0,
-     "aenderung": 234.2,
+     "aenderung": 217.8,
      "quelle": "Verlauf"
     },
     {
@@ -158,32 +158,6 @@
      "quelle": "Verlauf"
     },
     {
-     "id": "sv10.5b-154",
-     "name": "Geronimatz",
-     "set": "Schwarze Blitze",
-     "nummer": "154",
-     "bild": "https://assets.tcgdex.net/de/sv/sv10.5b/154",
-     "trend": 23.24,
-     "avg1": 4.46,
-     "avg7": 22.05,
-     "avg30": 10.63,
-     "aenderung": 189.1,
-     "quelle": "Verlauf"
-    },
-    {
-     "id": "sv04.5-171",
-     "name": "Epitaff",
-     "set": "Paldeas Schicksale",
-     "nummer": "171",
-     "bild": "https://assets.tcgdex.net/de/sv/sv04.5/171",
-     "trend": 7.59,
-     "avg1": 2.5,
-     "avg7": 11.82,
-     "avg30": 4.61,
-     "aenderung": 137.2,
-     "quelle": "Verlauf"
-    },
-    {
      "id": "swsh3-196",
      "name": "Rose",
      "set": "Flammende Finsternis",
@@ -193,33 +167,7 @@
      "avg1": 40.0,
      "avg7": 8.17,
      "avg30": 4.55,
-     "aenderung": 122.8,
-     "quelle": "Verlauf"
-    },
-    {
-     "id": "sv01-215",
-     "name": "Riolu",
-     "set": "Karmesin & Purpur",
-     "nummer": "215",
-     "bild": "https://assets.tcgdex.net/de/sv/sv01/215",
-     "trend": 17.62,
-     "avg1": 15.41,
-     "avg7": 17.43,
-     "avg30": 16.31,
-     "aenderung": 106.3,
-     "quelle": "Verlauf"
-    },
-    {
-     "id": "swsh5-148",
-     "name": "Mimigma V",
-     "set": "Kampfstile",
-     "nummer": "148",
-     "bild": "https://assets.tcgdex.net/de/swsh/swsh5/148",
-     "trend": 30.54,
-     "avg1": 39.0,
-     "avg7": 29.64,
-     "avg30": 31.61,
-     "aenderung": 96.7,
+     "aenderung": 130.0,
      "quelle": "Verlauf"
     },
     {
@@ -236,16 +184,68 @@
      "quelle": "Verlauf"
     },
     {
-     "id": "swsh7-219",
-     "name": "Duraludon VMAX",
-     "set": "Drachenwandel",
-     "nummer": "219",
-     "bild": "https://assets.tcgdex.net/de/swsh/swsh7/219",
-     "trend": 12.33,
-     "avg1": 6.89,
-     "avg7": 11.62,
-     "avg30": 8.26,
-     "aenderung": 76.1,
+     "id": "swsh10-209",
+     "name": "Hisui-Admurai VSTAR",
+     "set": "Astralglanz",
+     "nummer": "209",
+     "bild": "https://assets.tcgdex.net/de/swsh/swsh10/209",
+     "trend": 6.63,
+     "avg1": 4.5,
+     "avg7": 6.58,
+     "avg30": 6.48,
+     "aenderung": 71.3,
+     "quelle": "Verlauf"
+    },
+    {
+     "id": "sv10.5b-155",
+     "name": "Washakwil",
+     "set": "Schwarze Blitze",
+     "nummer": "155",
+     "bild": "https://assets.tcgdex.net/de/sv/sv10.5b/155",
+     "trend": 14.94,
+     "avg1": 60.0,
+     "avg7": 23.22,
+     "avg30": 12.81,
+     "aenderung": 64.9,
+     "quelle": "Verlauf"
+    },
+    {
+     "id": "swsh10-194",
+     "name": "Machomei VMAX",
+     "set": "Astralglanz",
+     "nummer": "194",
+     "bild": "https://assets.tcgdex.net/de/swsh/swsh10/194",
+     "trend": 10.52,
+     "avg1": 8.99,
+     "avg7": 9.84,
+     "avg30": 10.86,
+     "aenderung": 56.5,
+     "quelle": "Verlauf"
+    },
+    {
+     "id": "swsh5-146",
+     "name": "Impoleon V",
+     "set": "Kampfstile",
+     "nummer": "146",
+     "bild": "https://assets.tcgdex.net/de/swsh/swsh5/146",
+     "trend": 62.04,
+     "avg1": 44.95,
+     "avg7": 62.62,
+     "avg30": 56.32,
+     "aenderung": 54.3,
+     "quelle": "Verlauf"
+    },
+    {
+     "id": "swsh1-206",
+     "name": "Relaxo VMAX",
+     "set": "Schwert & Schild",
+     "nummer": "206",
+     "bild": "https://assets.tcgdex.net/de/swsh/swsh1/206",
+     "trend": 90.43,
+     "avg1": 83.28,
+     "avg7": 86.3,
+     "avg30": 64.26,
+     "aenderung": 50.5,
      "quelle": "Verlauf"
     }
    ],
@@ -260,7 +260,7 @@
      "avg1": 16.27,
      "avg7": 14.86,
      "avg30": 20.07,
-     "aenderung": -45.1,
+     "aenderung": -40.3,
      "quelle": "Verlauf"
     },
     {
@@ -273,20 +273,7 @@
      "avg1": 15.29,
      "avg7": 30.55,
      "avg30": 39.92,
-     "aenderung": -37.6,
-     "quelle": "Verlauf"
-    },
-    {
-     "id": "swsh12-211",
-     "name": "Lugia VSTAR",
-     "set": "Silberne Sturmwinde",
-     "nummer": "211",
-     "bild": "https://assets.tcgdex.net/de/swsh/swsh12/211",
-     "trend": 17.28,
-     "avg1": 15.75,
-     "avg7": 21.86,
-     "avg30": 29.53,
-     "aenderung": -34.1,
+     "aenderung": -31.5,
      "quelle": "Verlauf"
     },
     {
@@ -299,46 +286,20 @@
      "avg1": 12.99,
      "avg7": 17.75,
      "avg30": 18.71,
-     "aenderung": -33.8,
+     "aenderung": -29.7,
      "quelle": "Verlauf"
     },
     {
-     "id": "sv10.5b-153",
-     "name": "Chillabell",
-     "set": "Schwarze Blitze",
-     "nummer": "153",
-     "bild": "https://assets.tcgdex.net/de/sv/sv10.5b/153",
-     "trend": 17.71,
-     "avg1": 25.89,
-     "avg7": 13.89,
-     "avg30": 14.57,
-     "aenderung": -33.1,
-     "quelle": "Verlauf"
-    },
-    {
-     "id": "swsh12.5-102",
-     "name": "Rayquaza VMAX",
-     "set": "Zenit der Könige",
-     "nummer": "102",
-     "bild": "https://assets.tcgdex.net/de/swsh/swsh12.5/102",
-     "trend": 16.92,
-     "avg1": 13.49,
-     "avg7": 12.25,
-     "avg30": 14.2,
-     "aenderung": -28.8,
-     "quelle": "Verlauf"
-    },
-    {
-     "id": "me01-155",
-     "name": "Mega-Bisaflor-ex",
-     "set": "Mega-Entwicklung",
-     "nummer": "155",
-     "bild": "https://assets.tcgdex.net/de/me/me01/155",
-     "trend": 9.07,
-     "avg1": 8.74,
-     "avg7": 8.92,
-     "avg30": 9.78,
-     "aenderung": -28.2,
+     "id": "swsh12-211",
+     "name": "Lugia VSTAR",
+     "set": "Silberne Sturmwinde",
+     "nummer": "211",
+     "bild": "https://assets.tcgdex.net/de/swsh/swsh12/211",
+     "trend": 17.28,
+     "avg1": 15.75,
+     "avg7": 21.86,
+     "avg30": 29.53,
+     "aenderung": -28.4,
      "quelle": "Verlauf"
     },
     {
@@ -368,35 +329,61 @@
      "quelle": "Verlauf"
     },
     {
-     "id": "sv01-210",
-     "name": "Traumato",
-     "set": "Karmesin & Purpur",
-     "nummer": "210",
-     "bild": "https://assets.tcgdex.net/de/sv/sv01/210",
-     "trend": 47.78,
-     "avg1": 38.0,
-     "avg7": 40.37,
-     "avg30": 56.83,
-     "aenderung": -27.1,
+     "id": "sv10.5b-153",
+     "name": "Chillabell",
+     "set": "Schwarze Blitze",
+     "nummer": "153",
+     "bild": "https://assets.tcgdex.net/de/sv/sv10.5b/153",
+     "trend": 17.71,
+     "avg1": 25.89,
+     "avg7": 13.89,
+     "avg30": 14.57,
+     "aenderung": -27.5,
+     "quelle": "Verlauf"
+    },
+    {
+     "id": "swsh12.5-102",
+     "name": "Rayquaza VMAX",
+     "set": "Zenit der Könige",
+     "nummer": "102",
+     "bild": "https://assets.tcgdex.net/de/swsh/swsh12.5/102",
+     "trend": 16.92,
+     "avg1": 13.49,
+     "avg7": 12.25,
+     "avg30": 14.2,
+     "aenderung": -25.9,
+     "quelle": "Verlauf"
+    },
+    {
+     "id": "swsh5-179",
+     "name": "Hundemon",
+     "set": "Kampfstile",
+     "nummer": "179",
+     "bild": "https://assets.tcgdex.net/de/swsh/swsh5/179",
+     "trend": 15.37,
+     "avg1": 22.0,
+     "avg7": 20.08,
+     "avg30": 25.25,
+     "aenderung": -25.5,
+     "quelle": "Verlauf"
+    },
+    {
+     "id": "swsh8-265",
+     "name": "Skelabra VMAX",
+     "set": "Fusionsangriff",
+     "nummer": "265",
+     "bild": "https://assets.tcgdex.net/de/swsh/swsh8/265",
+     "trend": 8.99,
+     "avg1": 5.69,
+     "avg7": 11.37,
+     "avg30": 11.3,
+     "aenderung": -24.9,
      "quelle": "Verlauf"
     }
    ]
   },
   "30": {
    "gewinner": [
-    {
-     "id": "sv02-211",
-     "name": "Raichu",
-     "set": "Entwicklungen in Paldea",
-     "nummer": "211",
-     "bild": "https://assets.tcgdex.net/de/sv/sv02/211",
-     "trend": 57.27,
-     "avg1": 39.0,
-     "avg7": 48.63,
-     "avg30": 49.04,
-     "aenderung": 286250.0,
-     "quelle": "Verlauf"
-    },
     {
      "id": "me06-138",
      "name": "Mega-Rayquaza-ex",
@@ -446,7 +433,7 @@
      "avg1": 6.13,
      "avg7": 6.79,
      "avg30": 6.35,
-     "aenderung": 444.9,
+     "aenderung": 2695.7,
      "quelle": "Verlauf"
     },
     {
@@ -459,7 +446,7 @@
      "avg1": 924.98,
      "avg7": 828.83,
      "avg30": 402.37,
-     "aenderung": 256.4,
+     "aenderung": 269.1,
      "quelle": "Verlauf"
     },
     {
@@ -472,7 +459,7 @@
      "avg1": 4.46,
      "avg7": 22.05,
      "avg30": 10.63,
-     "aenderung": 186.9,
+     "aenderung": 184.8,
      "quelle": "Verlauf"
     },
     {
@@ -485,7 +472,7 @@
      "avg1": 2.5,
      "avg7": 11.82,
      "avg30": 4.61,
-     "aenderung": 185.3,
+     "aenderung": 182.2,
      "quelle": "Verlauf"
     },
     {
@@ -498,7 +485,7 @@
      "avg1": 1.55,
      "avg7": 3.29,
      "avg30": 2.0,
-     "aenderung": 174.1,
+     "aenderung": 178.5,
      "quelle": "Verlauf"
     },
     {
@@ -512,6 +499,19 @@
      "avg7": 8.17,
      "avg30": 4.55,
      "aenderung": 140.6,
+     "quelle": "Verlauf"
+    },
+    {
+     "id": "swsh10-170",
+     "name": "Jirachi V",
+     "set": "Astralglanz",
+     "nummer": "170",
+     "bild": "https://assets.tcgdex.net/de/swsh/swsh10/170",
+     "trend": 24.46,
+     "avg1": 12.99,
+     "avg7": 17.75,
+     "avg30": 18.71,
+     "aenderung": 126.3,
      "quelle": "Verlauf"
     }
    ],
@@ -530,19 +530,6 @@
      "quelle": "Verlauf"
     },
     {
-     "id": "sv05-166",
-     "name": "Kronjuwild",
-     "set": "Gewalten der Zeit",
-     "nummer": "166",
-     "bild": "https://assets.tcgdex.net/de/sv/sv05/166",
-     "trend": 25.61,
-     "avg1": 21.5,
-     "avg7": 25.91,
-     "avg30": 24.89,
-     "aenderung": -64.5,
-     "quelle": "Verlauf"
-    },
-    {
      "id": "swsh12-211",
      "name": "Lugia VSTAR",
      "set": "Silberne Sturmwinde",
@@ -553,6 +540,19 @@
      "avg7": 21.86,
      "avg30": 29.53,
      "aenderung": -63.3,
+     "quelle": "Verlauf"
+    },
+    {
+     "id": "sv05-166",
+     "name": "Kronjuwild",
+     "set": "Gewalten der Zeit",
+     "nummer": "166",
+     "bild": "https://assets.tcgdex.net/de/sv/sv05/166",
+     "trend": 25.61,
+     "avg1": 21.5,
+     "avg7": 25.91,
+     "avg30": 24.89,
+     "aenderung": -63.2,
      "quelle": "Verlauf"
     },
     {
@@ -578,7 +578,7 @@
      "avg1": 22.0,
      "avg7": 20.08,
      "avg30": 25.25,
-     "aenderung": -55.9,
+     "aenderung": -54.5,
      "quelle": "Verlauf"
     },
     {
@@ -621,29 +621,29 @@
      "quelle": "Verlauf"
     },
     {
-     "id": "sv03.5-205",
-     "name": "Mew-ex",
-     "set": "151",
-     "nummer": "205",
-     "bild": "https://assets.tcgdex.net/de/sv/sv03.5/205",
-     "trend": 14.54,
-     "avg1": 17.44,
-     "avg7": 15.53,
-     "avg30": 20.93,
-     "aenderung": -46.3,
+     "id": "sv10.5b-105",
+     "name": "Branawarz",
+     "set": "Schwarze Blitze",
+     "nummer": "105",
+     "bild": "https://assets.tcgdex.net/de/sv/sv10.5b/105",
+     "trend": 135.62,
+     "avg1": 153.84,
+     "avg7": 146.18,
+     "avg30": 247.49,
+     "aenderung": -47.4,
      "quelle": "Verlauf"
     },
     {
-     "id": "sv10.5w-165",
-     "name": "Elfun-ex",
-     "set": "Weiße Flammen",
-     "nummer": "165",
-     "bild": "https://assets.tcgdex.net/de/sv/sv10.5w/165",
-     "trend": 14.97,
-     "avg1": 13.0,
-     "avg7": 20.92,
-     "avg30": 23.8,
-     "aenderung": -43.4,
+     "id": "swsh6-174",
+     "name": "Galar-Zapdos V",
+     "set": "Schaurige Herrschaft",
+     "nummer": "174",
+     "bild": "https://assets.tcgdex.net/de/swsh/swsh6/174",
+     "trend": 41.45,
+     "avg1": 15.99,
+     "avg7": 42.49,
+     "avg30": 61.99,
+     "aenderung": -45.6,
      "quelle": "Verlauf"
     }
    ]
