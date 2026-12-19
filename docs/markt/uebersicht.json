@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-18T08:44:22+00:00",
+ "stand": "2026-12-19T08:31:57+00:00",
  "karten_gesamt": 8703,
  "sets": 54,
  "min_preis_listen": 5.0,
@@ -54,10 +54,10 @@
    "set": "Erhabene Helden",
    "nummer": "276",
    "bild": "https://assets.tcgdex.net/de/me/me02.5/276",
-   "trend": 655.19,
-   "avg1": 775.0,
-   "avg7": 704.91,
-   "avg30": 755.14
+   "trend": 649.21,
+   "avg1": 630.0,
+   "avg7": 651.25,
+   "avg30": 744.68
   },
   {
    "id": "me02.5-294",
@@ -65,10 +65,10 @@
    "set": "Erhabene Helden",
    "nummer": "294",
    "bild": "https://assets.tcgdex.net/de/me/me02.5/294",
-   "trend": 363.15,
-   "avg1": 255.8,
-   "avg7": 270.84,
-   "avg30": 378.02
+   "trend": 342.94,
+   "avg1": 239.99,
+   "avg7": 247.53,
+   "avg30": 378.04
   },
   {
    "id": "me02.5-290",
@@ -76,10 +76,10 @@
    "set": "Erhabene Helden",
    "nummer": "290",
    "bild": "https://assets.tcgdex.net/de/me/me02.5/290",
-   "trend": 303.92,
-   "avg1": 238.13,
-   "avg7": 302.43,
-   "avg30": 310.87
+   "trend": 298.1,
+   "avg1": 284.9,
+   "avg7": 289.5,
+   "avg30": 313.52
   },
   {
    "id": "me06-138",
@@ -109,28 +109,15 @@
    "set": "Erhabene Helden",
    "nummer": "295",
    "bild": "https://assets.tcgdex.net/de/me/me02.5/295",
-   "trend": 219.23,
-   "avg1": 175.0,
-   "avg7": 142.51,
-   "avg30": 195.3
+   "trend": 207.3,
+   "avg1": 137.5,
+   "avg7": 145.54,
+   "avg30": 194.56
   }
  ],
  "bewegung": {
   "7": {
    "gewinner": [
-    {
-     "id": "swsh10-209",
-     "name": "Hisui-Admurai VSTAR",
-     "set": "Astralglanz",
-     "nummer": "209",
-     "bild": "https://assets.tcgdex.net/de/swsh/swsh10/209",
-     "trend": 6.67,
-     "avg1": 5.99,
-     "avg7": 5.83,
-     "avg30": 6.46,
-     "aenderung": 470.1,
-     "quelle": "Verlauf"
-    },
     {
      "id": "sv03.5-195",
      "name": "Sarahs Hilfe",
@@ -141,20 +128,7 @@
      "avg1": 4.11,
      "avg7": 7.65,
      "avg30": 4.99,
-     "aenderung": 149.4,
-     "quelle": "Verlauf"
-    },
-    {
-     "id": "swsh3-196",
-     "name": "Rose",
-     "set": "Flammende Finsternis",
-     "nummer": "196",
-     "bild": "https://assets.tcgdex.net/de/swsh/swsh3/196",
-     "trend": 7.67,
-     "avg1": 2.95,
-     "avg7": 8.04,
-     "avg30": 4.54,
-     "aenderung": 129.0,
+     "aenderung": 156.1,
      "quelle": "Verlauf"
     },
     {
@@ -167,20 +141,7 @@
      "avg1": 1608.32,
      "avg7": 1856.81,
      "avg30": 1318.88,
-     "aenderung": 96.4,
-     "quelle": "Verlauf"
-    },
-    {
-     "id": "sv05-184",
-     "name": "Sen-Long",
-     "set": "Gewalten der Zeit",
-     "nummer": "184",
-     "bild": "https://assets.tcgdex.net/de/sv/sv05/184",
-     "trend": 21.7,
-     "avg1": 77.83,
-     "avg7": 31.82,
-     "avg30": 15.05,
-     "aenderung": 95.5,
+     "aenderung": 102.2,
      "quelle": "Verlauf"
     },
     {
@@ -193,7 +154,20 @@
      "avg1": 18.64,
      "avg7": 5.07,
      "avg30": 3.65,
-     "aenderung": 88.2,
+     "aenderung": 89.9,
+     "quelle": "Verlauf"
+    },
+    {
+     "id": "sv05-184",
+     "name": "Sen-Long",
+     "set": "Gewalten der Zeit",
+     "nummer": "184",
+     "bild": "https://assets.tcgdex.net/de/sv/sv05/184",
+     "trend": 21.7,
+     "avg1": 77.83,
+     "avg7": 31.82,
+     "avg30": 15.05,
+     "aenderung": 89.4,
      "quelle": "Verlauf"
     },
     {
@@ -202,11 +176,24 @@
      "set": "Verlorener Ursprung",
      "nummer": "193",
      "bild": "https://assets.tcgdex.net/de/swsh/swsh11/193",
-     "trend": 6.54,
-     "avg1": 24.5,
-     "avg7": 6.0,
-     "avg30": 4.36,
-     "aenderung": 73.0,
+     "trend": 6.58,
+     "avg1": 5.19,
+     "avg7": 6.33,
+     "avg30": 4.39,
+     "aenderung": 72.7,
+     "quelle": "Verlauf"
+    },
+    {
+     "id": "sv02-194",
+     "name": "Skaraborn",
+     "set": "Entwicklungen in Paldea",
+     "nummer": "194",
+     "bild": "https://assets.tcgdex.net/de/sv/sv02/194",
+     "trend": 15.54,
+     "avg1": 20.61,
+     "avg7": 16.16,
+     "avg30": 16.81,
+     "aenderung": 68.9,
      "quelle": "Verlauf"
     },
     {
@@ -215,11 +202,11 @@
      "set": "Drachenwandel",
      "nummer": "224",
      "bild": "https://assets.tcgdex.net/de/swsh/swsh7/224",
-     "trend": 9.52,
-     "avg1": 4.99,
-     "avg7": 10.88,
-     "avg30": 6.84,
-     "aenderung": 67.0,
+     "trend": 9.6,
+     "avg1": 7.48,
+     "avg7": 9.37,
+     "avg30": 6.86,
+     "aenderung": 68.4,
      "quelle": "Verlauf"
     },
     {
@@ -232,7 +219,20 @@
      "avg1": 14.32,
      "avg7": 5.69,
      "avg30": 3.95,
-     "aenderung": 63.8,
+     "aenderung": 62.4,
+     "quelle": "Verlauf"
+    },
+    {
+     "id": "me02.5-235",
+     "name": "Togekiss",
+     "set": "Erhabene Helden",
+     "nummer": "235",
+     "bild": "https://assets.tcgdex.net/de/me/me02.5/235",
+     "trend": 5.34,
+     "avg1": 16.21,
+     "avg7": 4.52,
+     "avg30": 3.78,
+     "aenderung": 59.4,
      "quelle": "Verlauf"
     },
     {
@@ -241,28 +241,15 @@
      "set": "Paldeas Schicksale",
      "nummer": "154",
      "bild": "https://assets.tcgdex.net/de/sv/sv04.5/154",
-     "trend": 7.9,
-     "avg1": 30.0,
-     "avg7": 8.01,
-     "avg30": 6.06,
-     "aenderung": 45.5,
+     "trend": 8.05,
+     "avg1": 6.0,
+     "avg7": 7.74,
+     "avg30": 6.02,
+     "aenderung": 57.2,
      "quelle": "Verlauf"
     }
    ],
    "verlierer": [
-    {
-     "id": "sv05-177",
-     "name": "Nebulak",
-     "set": "Gewalten der Zeit",
-     "nummer": "177",
-     "bild": "https://assets.tcgdex.net/de/sv/sv05/177",
-     "trend": 31.66,
-     "avg1": 40.9,
-     "avg7": 59.28,
-     "avg30": 63.96,
-     "aenderung": -38.7,
-     "quelle": "Verlauf"
-    },
     {
      "id": "sv04-195",
      "name": "Elezeba",
@@ -273,7 +260,7 @@
      "avg1": 6.45,
      "avg7": 6.3,
      "avg30": 7.53,
-     "aenderung": -35.5,
+     "aenderung": -31.5,
      "quelle": "Verlauf"
     },
     {
@@ -286,20 +273,46 @@
      "avg1": 13.73,
      "avg7": 13.87,
      "avg30": 16.41,
-     "aenderung": -35.1,
+     "aenderung": -31.0,
      "quelle": "Verlauf"
     },
     {
-     "id": "swsh10-170",
-     "name": "Jirachi V",
-     "set": "Astralglanz",
-     "nummer": "170",
-     "bild": "https://assets.tcgdex.net/de/swsh/swsh10/170",
-     "trend": 18.87,
-     "avg1": 15.5,
-     "avg7": 14.12,
-     "avg30": 19.13,
-     "aenderung": -30.4,
+     "id": "swsh12.5-102",
+     "name": "Rayquaza VMAX",
+     "set": "Zenit der Könige",
+     "nummer": "102",
+     "bild": "https://assets.tcgdex.net/de/swsh/swsh12.5/102",
+     "trend": 11.74,
+     "avg1": 12.73,
+     "avg7": 12.89,
+     "avg30": 14.23,
+     "aenderung": -30.6,
+     "quelle": "Verlauf"
+    },
+    {
+     "id": "sv10.5b-153",
+     "name": "Chillabell",
+     "set": "Schwarze Blitze",
+     "nummer": "153",
+     "bild": "https://assets.tcgdex.net/de/sv/sv10.5b/153",
+     "trend": 13.21,
+     "avg1": 17.97,
+     "avg7": 16.82,
+     "avg30": 14.7,
+     "aenderung": -25.4,
+     "quelle": "Verlauf"
+    },
+    {
+     "id": "sv10.5b-105",
+     "name": "Branawarz",
+     "set": "Schwarze Blitze",
+     "nummer": "105",
+     "bild": "https://assets.tcgdex.net/de/sv/sv10.5b/105",
+     "trend": 101.55,
+     "avg1": 149.5,
+     "avg7": 152.87,
+     "avg30": 245.62,
+     "aenderung": -25.1,
      "quelle": "Verlauf"
     },
     {
@@ -312,46 +325,7 @@
      "avg1": 5.1,
      "avg7": 4.7,
      "avg30": 6.15,
-     "aenderung": -28.7,
-     "quelle": "Verlauf"
-    },
-    {
-     "id": "swsh6-174",
-     "name": "Galar-Zapdos V",
-     "set": "Schaurige Herrschaft",
-     "nummer": "174",
-     "bild": "https://assets.tcgdex.net/de/swsh/swsh6/174",
-     "trend": 33.57,
-     "avg1": 34.99,
-     "avg7": 41.99,
-     "avg30": 63.46,
-     "aenderung": -28.3,
-     "quelle": "Verlauf"
-    },
-    {
-     "id": "swsh12.5-102",
-     "name": "Rayquaza VMAX",
-     "set": "Zenit der Könige",
-     "nummer": "102",
-     "bild": "https://assets.tcgdex.net/de/swsh/swsh12.5/102",
-     "trend": 12.84,
-     "avg1": 12.88,
-     "avg7": 12.58,
-     "avg30": 14.12,
-     "aenderung": -25.9,
-     "quelle": "Verlauf"
-    },
-    {
-     "id": "sv10-242",
-     "name": "Team Rockets Iksbat-ex",
-     "set": "Ewige Rivalen",
-     "nummer": "242",
-     "bild": "https://assets.tcgdex.net/de/sv/sv10/242",
-     "trend": 14.15,
-     "avg1": 14.77,
-     "avg7": 15.55,
-     "avg30": 16.99,
-     "aenderung": -24.8,
+     "aenderung": -25.0,
      "quelle": "Verlauf"
     },
     {
@@ -360,24 +334,50 @@
      "set": "Schwarze Blitze",
      "nummer": "146",
      "bild": "https://assets.tcgdex.net/de/sv/sv10.5b/146",
-     "trend": 15.99,
-     "avg1": 20.49,
-     "avg7": 23.74,
-     "avg30": 29.98,
-     "aenderung": -23.6,
+     "trend": 15.46,
+     "avg1": 26.3,
+     "avg7": 25.28,
+     "avg30": 29.82,
+     "aenderung": -23.7,
      "quelle": "Verlauf"
     },
     {
-     "id": "swsh8-265",
-     "name": "Skelabra VMAX",
-     "set": "Fusionsangriff",
-     "nummer": "265",
-     "bild": "https://assets.tcgdex.net/de/swsh/swsh8/265",
-     "trend": 7.62,
-     "avg1": 9.99,
-     "avg7": 8.81,
-     "avg30": 11.18,
-     "aenderung": -23.5,
+     "id": "sv04-208",
+     "name": "Stahlos",
+     "set": "Paradoxrift",
+     "nummer": "208",
+     "bild": "https://assets.tcgdex.net/de/sv/sv04/208",
+     "trend": 24.11,
+     "avg1": 17.8,
+     "avg7": 28.12,
+     "avg30": 25.65,
+     "aenderung": -23.3,
+     "quelle": "Verlauf"
+    },
+    {
+     "id": "swsh10-170",
+     "name": "Jirachi V",
+     "set": "Astralglanz",
+     "nummer": "170",
+     "bild": "https://assets.tcgdex.net/de/swsh/swsh10/170",
+     "trend": 18.87,
+     "avg1": 15.5,
+     "avg7": 14.12,
+     "avg30": 19.13,
+     "aenderung": -22.9,
+     "quelle": "Verlauf"
+    },
+    {
+     "id": "sv10-242",
+     "name": "Team Rockets Iksbat-ex",
+     "set": "Ewige Rivalen",
+     "nummer": "242",
+     "bild": "https://assets.tcgdex.net/de/sv/sv10/242",
+     "trend": 13.6,
+     "avg1": 14.73,
+     "avg7": 15.79,
+     "avg30": 16.89,
+     "aenderung": -22.8,
      "quelle": "Verlauf"
     }
    ]
@@ -390,11 +390,11 @@
      "set": "Delta-Herrschaft",
      "nummer": "137",
      "bild": "https://assets.tcgdex.net/de/me/me06/137",
-     "trend": 22.38,
-     "avg1": 22.7,
-     "avg7": 21.36,
-     "avg30": 21.13,
-     "aenderung": 9630.4,
+     "trend": 22.36,
+     "avg1": 21.96,
+     "avg7": 21.54,
+     "avg30": 21.26,
+     "aenderung": 9621.7,
      "quelle": "Verlauf"
     },
     {
@@ -416,11 +416,11 @@
      "set": "Delta-Herrschaft",
      "nummer": "141",
      "bild": "https://assets.tcgdex.net/de/me/me06/141",
-     "trend": 151.28,
-     "avg1": 155.28,
-     "avg7": 154.53,
-     "avg30": 175.13,
-     "aenderung": 4702.5,
+     "trend": 147.95,
+     "avg1": 153.74,
+     "avg7": 153.1,
+     "avg30": 174.53,
+     "aenderung": 4596.8,
      "quelle": "Verlauf"
     },
     {
@@ -442,24 +442,11 @@
      "set": "Entwicklungen in Paldea",
      "nummer": "203",
      "bild": "https://assets.tcgdex.net/de/sv/sv02/203",
-     "trend": 506.66,
-     "avg1": 145.0,
-     "avg7": 912.15,
-     "avg30": 388.43,
-     "aenderung": 169.8,
-     "quelle": "Verlauf"
-    },
-    {
-     "id": "sv04.5-171",
-     "name": "Epitaff",
-     "set": "Paldeas Schicksale",
-     "nummer": "171",
-     "bild": "https://assets.tcgdex.net/de/sv/sv04.5/171",
-     "trend": 6.88,
-     "avg1": 3.0,
-     "avg7": 10.77,
-     "avg30": 4.65,
-     "aenderung": 156.7,
+     "trend": 479.26,
+     "avg1": 183.28,
+     "avg7": 713.74,
+     "avg30": 370.44,
+     "aenderung": 155.2,
      "quelle": "Verlauf"
     },
     {
@@ -513,33 +500,33 @@
      "avg30": 3.65,
      "aenderung": 97.8,
      "quelle": "Verlauf"
+    },
+    {
+     "id": "swsh11-193",
+     "name": "Lady",
+     "set": "Verlorener Ursprung",
+     "nummer": "193",
+     "bild": "https://assets.tcgdex.net/de/swsh/swsh11/193",
+     "trend": 6.58,
+     "avg1": 5.19,
+     "avg7": 6.33,
+     "avg30": 4.39,
+     "aenderung": 97.0,
+     "quelle": "Verlauf"
     }
    ],
    "verlierer": [
-    {
-     "id": "sv05-177",
-     "name": "Nebulak",
-     "set": "Gewalten der Zeit",
-     "nummer": "177",
-     "bild": "https://assets.tcgdex.net/de/sv/sv05/177",
-     "trend": 31.66,
-     "avg1": 40.9,
-     "avg7": 59.28,
-     "avg30": 63.96,
-     "aenderung": -75.7,
-     "quelle": "Verlauf"
-    },
     {
      "id": "sv10.5b-146",
      "name": "Sharfax",
      "set": "Schwarze Blitze",
      "nummer": "146",
      "bild": "https://assets.tcgdex.net/de/sv/sv10.5b/146",
-     "trend": 15.99,
-     "avg1": 20.49,
-     "avg7": 23.74,
-     "avg30": 29.98,
-     "aenderung": -61.4,
+     "trend": 15.46,
+     "avg1": 26.3,
+     "avg7": 25.28,
+     "avg30": 29.82,
+     "aenderung": -62.6,
      "quelle": "Verlauf"
     },
     {
@@ -548,11 +535,11 @@
      "set": "Kampfstile",
      "nummer": "179",
      "bild": "https://assets.tcgdex.net/de/swsh/swsh5/179",
-     "trend": 12.77,
-     "avg1": 20.72,
-     "avg7": 20.23,
-     "avg30": 25.21,
-     "aenderung": -60.5,
+     "trend": 14.16,
+     "avg1": 18.0,
+     "avg7": 20.02,
+     "avg30": 23.11,
+     "aenderung": -56.2,
      "quelle": "Verlauf"
     },
     {
@@ -569,6 +556,19 @@
      "quelle": "Verlauf"
     },
     {
+     "id": "sv05-211",
+     "name": "Jens' Überzeugung",
+     "set": "Gewalten der Zeit",
+     "nummer": "211",
+     "bild": "https://assets.tcgdex.net/de/sv/sv05/211",
+     "trend": 38.21,
+     "avg1": 46.56,
+     "avg7": 47.51,
+     "avg30": 51.27,
+     "aenderung": -54.3,
+     "quelle": "Verlauf"
+    },
+    {
      "id": "swsh10.5-072",
      "name": "Mewtu V",
      "set": "Pokémon GO",
@@ -579,6 +579,19 @@
      "avg7": 62.9,
      "avg30": 60.15,
      "aenderung": -54.1,
+     "quelle": "Verlauf"
+    },
+    {
+     "id": "sv05-177",
+     "name": "Nebulak",
+     "set": "Gewalten der Zeit",
+     "nummer": "177",
+     "bild": "https://assets.tcgdex.net/de/sv/sv05/177",
+     "trend": 61.24,
+     "avg1": 66.48,
+     "avg7": 57.27,
+     "avg30": 59.58,
+     "aenderung": -53.1,
      "quelle": "Verlauf"
     },
     {
@@ -595,28 +608,15 @@
      "quelle": "Verlauf"
     },
     {
-     "id": "sv05-211",
-     "name": "Jens' Überzeugung",
-     "set": "Gewalten der Zeit",
-     "nummer": "211",
-     "bild": "https://assets.tcgdex.net/de/sv/sv05/211",
-     "trend": 40.8,
-     "avg1": 46.48,
-     "avg7": 48.53,
-     "avg30": 51.61,
-     "aenderung": -51.2,
-     "quelle": "Verlauf"
-    },
-    {
      "id": "sv02-194",
      "name": "Skaraborn",
      "set": "Entwicklungen in Paldea",
      "nummer": "194",
      "bild": "https://assets.tcgdex.net/de/sv/sv02/194",
-     "trend": 15.55,
-     "avg1": 19.03,
-     "avg7": 14.99,
-     "avg30": 16.3,
+     "trend": 15.54,
+     "avg1": 20.61,
+     "avg7": 16.16,
+     "avg30": 16.81,
      "aenderung": -50.0,
      "quelle": "Verlauf"
     },
@@ -634,16 +634,16 @@
      "quelle": "Verlauf"
     },
     {
-     "id": "swsh6-174",
-     "name": "Galar-Zapdos V",
-     "set": "Schaurige Herrschaft",
-     "nummer": "174",
-     "bild": "https://assets.tcgdex.net/de/swsh/swsh6/174",
-     "trend": 33.57,
-     "avg1": 34.99,
-     "avg7": 41.99,
-     "avg30": 63.46,
-     "aenderung": -47.9,
+     "id": "sv10.5b-105",
+     "name": "Branawarz",
+     "set": "Schwarze Blitze",
+     "nummer": "105",
+     "bild": "https://assets.tcgdex.net/de/sv/sv10.5b/105",
+     "trend": 101.55,
+     "avg1": 149.5,
+     "avg7": 152.87,
+     "avg30": 245.62,
+     "aenderung": -48.1,
      "quelle": "Verlauf"
     }
    ]
