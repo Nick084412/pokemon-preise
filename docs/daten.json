@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-26T12:58:24+00:00",
+ "stand": "2026-12-26T18:50:58+00:00",
  "ebay_aktiv": false,
  "rabatt_prozent": 20.0,
  "karten": [
@@ -14,16 +14,16 @@
    "bild": "https://assets.tcgdex.net/de/sv/sv03.5/199/high.webp",
    "release": "2023-09-22",
    "cardmarket": {
-    "trend": 331.45,
+    "trend": 327.85,
     "ab": 198.0,
     "durchschnitt": 321.27,
-    "avg1": 332.99,
-    "avg7": 339.47,
-    "avg30": 319.25,
-    "stand": "2026-12-25T14:33:53.604Z",
+    "avg1": 320.0,
+    "avg7": 355.71,
+    "avg30": 321.62,
+    "stand": "2026-12-26T14:33:54.116Z",
     "idProduct": 733794
    },
-   "tcgplayer_usd": 305.08,
+   "tcgplayer_usd": 304.72,
    "wunschpreis": 260,
    "deals": []
   },
@@ -38,13 +38,13 @@
    "bild": "https://assets.tcgdex.net/de/sv/sv08.5/161/high.webp",
    "release": "2025-01-17",
    "cardmarket": {
-    "trend": 1907.89,
+    "trend": 1844.84,
     "ab": 690.0,
     "durchschnitt": 1419.7,
-    "avg1": 500.0,
-    "avg7": 2283.0,
-    "avg30": 1409.54,
-    "stand": "2026-12-25T14:33:53.604Z",
+    "avg1": 1150.0,
+    "avg7": 2273.0,
+    "avg30": 1427.04,
+    "stand": "2026-12-26T14:33:54.102Z",
     "idProduct": 805555
    },
    "tcgplayer_usd": 1011.54,
@@ -63,12 +63,12 @@
    "release": "2021-08-27",
    "cardmarket": {
     "trend": 2005.01,
-    "ab": 250.0,
+    "ab": 500.0,
     "durchschnitt": 1916.73,
     "avg1": 1300.0,
     "avg7": 1648.09,
     "avg30": 1790.82,
-    "stand": "2026-12-25T14:33:53.577Z",
+    "stand": "2026-12-26T14:33:54.123Z",
     "idProduct": 574273
    },
    "tcgplayer_usd": 2051.14,
@@ -89,13 +89,13 @@
     "trend": 8.41,
     "ab": 3.44,
     "durchschnitt": 8.12,
-    "avg1": 8.49,
-    "avg7": 8.02,
-    "avg30": 8.12,
-    "stand": "2026-12-25T14:33:53.561Z",
+    "avg1": 7.8,
+    "avg7": 7.96,
+    "avg30": 8.07,
+    "stand": "2026-12-26T14:33:54.129Z",
     "idProduct": 733601
    },
-   "tcgplayer_usd": 8.2,
+   "tcgplayer_usd": 8.12,
    "wunschpreis": 5,
    "deals": []
   }
