@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-28T06:22:47+00:00",
+ "stand": "2026-12-28T18:59:04+00:00",
  "ebay_aktiv": false,
  "rabatt_prozent": 20.0,
  "karten": [
@@ -14,16 +14,16 @@
    "bild": "https://assets.tcgdex.net/de/sv/sv03.5/199/high.webp",
    "release": "2023-09-22",
    "cardmarket": {
-    "trend": 327.72,
+    "trend": 338.23,
     "ab": 198.0,
     "durchschnitt": 321.27,
-    "avg1": 310.0,
-    "avg7": 356.27,
-    "avg30": 321.26,
-    "stand": "2026-12-27T14:33:53.606Z",
+    "avg1": 304.95,
+    "avg7": 354.88,
+    "avg30": 313.93,
+    "stand": "2026-12-28T12:25:04.906Z",
     "idProduct": 733794
    },
-   "tcgplayer_usd": 305.19,
+   "tcgplayer_usd": 305.31,
    "wunschpreis": 260,
    "deals": []
   },
@@ -44,10 +44,10 @@
     "avg1": 1150.0,
     "avg7": 2273.0,
     "avg30": 1427.04,
-    "stand": "2026-12-27T17:53:49.386Z",
+    "stand": "2026-12-28T12:25:04.895Z",
     "idProduct": 805555
    },
-   "tcgplayer_usd": 1011.54,
+   "tcgplayer_usd": 1009.42,
    "wunschpreis": 750,
    "deals": []
   },
@@ -62,13 +62,13 @@
    "bild": "https://assets.tcgdex.net/de/swsh/swsh7/215/high.webp",
    "release": "2021-08-27",
    "cardmarket": {
-    "trend": 2005.01,
+    "trend": 1871.42,
     "ab": 500.0,
     "durchschnitt": 1916.73,
-    "avg1": 1300.0,
-    "avg7": 1648.09,
-    "avg30": 1790.82,
-    "stand": "2026-12-27T17:53:49.365Z",
+    "avg1": 989.99,
+    "avg7": 1659.09,
+    "avg30": 1785.32,
+    "stand": "2026-12-28T14:33:53.720Z",
     "idProduct": 574273
    },
    "tcgplayer_usd": 2051.14,
@@ -86,16 +86,16 @@
    "bild": "https://assets.tcgdex.net/de/sv/sv03.5/006/high.webp",
    "release": "2023-09-22",
    "cardmarket": {
-    "trend": 8.47,
+    "trend": 8.55,
     "ab": 3.45,
     "durchschnitt": 8.12,
-    "avg1": 8.62,
-    "avg7": 8.07,
-    "avg30": 8.08,
-    "stand": "2026-12-27T17:53:49.399Z",
+    "avg1": 9.27,
+    "avg7": 8.31,
+    "avg30": 8.16,
+    "stand": "2026-12-28T14:33:53.727Z",
     "idProduct": 733601
    },
-   "tcgplayer_usd": 8.74,
+   "tcgplayer_usd": 9.27,
    "wunschpreis": 5,
    "deals": []
   }
